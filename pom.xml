@@ -5,7 +5,7 @@
     <artifactId>direct-project-tools</artifactId>
     <packaging>pom</packaging>
     <name>Direct Project Tools</name>
-    <version>9.1.0-SNAPSHOT</version>
+    <version>9.0.2-SNAPSHOT</version>
     <description>Command line tools (certificate generation, DNS/LDAP certificate dumping, PKCS12/keystore management, policy building) built against the Direct Project Java reference implementation libraries.</description>
     <inceptionYear>2010</inceptionYear>
     <url>https://github.com/DirectProjectJavaRI/direct-project-tools</url>
@@ -46,17 +46,17 @@
 	   <dependency>
 	      <groupId>org.nhind</groupId>
 	      <artifactId>agent</artifactId>
-	      <version>9.1.0-SNAPSHOT</version>
+	      <version>9.0.2-SNAPSHOT</version>
 	   </dependency>
 	   <dependency>
 	      <groupId>org.nhind</groupId>
 	      <artifactId>direct-policy</artifactId>
-	      <version>9.1.0-SNAPSHOT</version>
+	      <version>9.0.2-SNAPSHOT</version>
 	   </dependency>
 	   <dependency>
 	      <groupId>org.nhind</groupId>
 	      <artifactId>direct-common</artifactId>
-	      <version>9.1.0-SNAPSHOT</version>
+	      <version>9.0.2-SNAPSHOT</version>
 	   </dependency>
    </dependencies>
    <build>
@@ -116,7 +116,7 @@
                         <artifactItem>
                            <groupId>org.nhind</groupId>
                            <artifactId>config-manager</artifactId>
-                           <version>9.1.0-SNAPSHOT</version>
+                           <version>9.0.2-SNAPSHOT</version>
                            <type>jar</type>
                            <outputDirectory>${project.build.directory}/tools/lib</outputDirectory>
                            <destFileName>config-manager.jar</destFileName>
