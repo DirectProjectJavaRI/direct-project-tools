@@ -46,4 +46,4 @@ Two runtime models in the shipped distribution: the classpath tools run `java -c
 
 ## Versioning
 
-The `9.0.2-SNAPSHOT` component versions and the project `<version>` are maintained by hand in `pom.xml` (including the `copy-config-manager` `<artifactItem>` version). The parent is `spring-boot-dependencies` for dependency and plugin version management.
+The `9.1.0-SNAPSHOT` component versions and the project `<version>` are maintained by hand in `pom.xml` (including the `copy-config-manager` `<artifactItem>` version). The parent is `spring-boot-dependencies` for dependency and plugin version management.
